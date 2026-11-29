@@ -1,16 +1,37 @@
-![]()
+<p align="center">
+  <img src="./tumblr_violinist%20divider.png" alt="Decorative divider">
+</p>
 
-<!--
-**sseptiscemia/sseptiscemia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>“Turns out my talent is my prison.”</strong><br>
+  <em>— Antonio</em><br><br>
+  A musician remembered for his haunting melodies,<br>
+  his ambition, and the sorrow hidden beneath his music.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="./tumblr_violinist%202.png" alt="Violinist" width="400">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <strong>“In lust and pride, the Violinist dwells.”</strong><br>
+  <em>“Despite his vice, Antonio never gave up his pursuit of music.”</em>
+</p>
+
+<p align="center">
+  <img src="./tumblr_violinist.webp" alt="Violinist artwork" width="500">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
