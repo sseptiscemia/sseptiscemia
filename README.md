@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./tumblr_violinist%20divider.png" alt="Decorative divider">
+  <img src="https://raw.githubusercontent.com/sseptiscemia/sseptiscemia/main/tumblr_violinist%20divider.png" alt="Decorative divider">
 </p>
 
 <p align="center">
@@ -21,6 +21,7 @@
 <p align="center">
   <img src="./tumblr_violinist.webp" alt="Violinist artwork" width="500">
 </p>
+
 
 
 
