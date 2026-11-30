@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sseptiscemia/sseptiscemia/main/tumblr_violinist%20divider.png" alt="Decorative divider">
+  <img src="https://github.com/sseptiscemia/sseptiscemia/blob/736d0d345f0d1ce60cff6174310e906701511be3/tumblr_violinist%20divider%20(1).png" alt="Decorative divider">
 </p>
 
 <p align="center">
